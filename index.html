@@ -161,6 +161,6 @@ put();if(calm){for(let i=0;i<700;i++)step();put();on=1}else new IntersectionObse
 /* глаза следят за пальцем и мышкой */
 addEventListener('pointermove',v=>{for(const e of $('.eye')){const s=e.ownerSVGElement.getBoundingClientRect(),x=v.clientX-s.left-s.width/2,y=v.clientY-s.top-s.height/2,d=Math.hypot(x,y)||1,k=Math.min(1,d/200)*9;e.style.transform=`translate(${x/d*k}px,${y/d*k}px)`}},{passive:true});
 {const q=document.querySelector('.sprout');if(calm)q.classList.add('on');else new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){q.classList.add('on');o.disconnect()}},{rootMargin:'0px 0px 25% 0px'}).observe(q.parentNode.querySelector("h2"))}
-addEventListener('hashchange',()=>show(pick()));show(pick());document.fonts.ready.then(vines);
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(T[h])show(h)});show(pick());document.fonts.ready.then(vines);
 let ow=innerWidth;addEventListener('resize',()=>{if(innerWidth!==ow){ow=innerWidth;size();vines();wake()}});
 }</script></body></html>
