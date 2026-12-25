@@ -1,5 +1,5 @@
 # WHY NO? · Valencia
 
-Сайт: https://galizcook.github.io/whyno/
+Сайт: https://galizcook.github.io/why-no-valencia/
 
-Правила логотипа и файлы: https://galizcook.github.io/whyno/brand/
+Правила логотипа и файлы: https://galizcook.github.io/why-no-valencia/brand/
