@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WhyNo: logotipo y archivos</title>
+<link rel="icon" type="image/png" href="../../icon.png">
+<style>@font-face{font-family:Nunito;src:url(../../fonts/nunito-latin.woff2);font-weight:200 1000}@font-face{font-family:Nunito;src:url(../../fonts/nunito-cyrillic.woff2);font-weight:200 1000;unicode-range:U+301,U+400-45F,U+490-491}.lng{position:absolute;top:14px;right:20px;color:var(--c);font-weight:700;padding:10px}</style>
+<style>
+:root{color-scheme:dark;--k:#000;--c:#FFF8E6;--g:#b5ae9b;--l:#35322b}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--k);color:var(--c);font:500 17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+main,.w{max-width:1160px;margin:auto;padding:0 20px}h1,h2{font-weight:900;line-height:1.08;margin:0}h2{font-size:36px;margin-bottom:8px}p{max-width:62ch;margin:0 0 20px;color:var(--g)}
+section{padding:56px 0;border-top:2px solid var(--l)}
+button{font:700 16px Nunito,system-ui,sans-serif;min-height:46px;padding:9px 18px;border-radius:24px;border:2px solid var(--c);background:none;color:var(--c);cursor:pointer}
+button:hover,button[aria-pressed=true],.main{background:var(--c);color:var(--k)}button:focus-visible{outline:3px solid #ff7a3c;outline-offset:3px}
+.r{display:flex;flex-wrap:wrap;gap:10px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><script src="marks.js"></script></head><body><a class="lng" href="../">Русский</a>
+<style>header{min-height:78vh;display:grid;place-content:center;justify-items:center;gap:32px;padding:48px 20px;text-align:center}header canvas{width:min(560px,86vw);height:auto}h1{font-size:22px;color:var(--g);font-weight:700}#say{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--c);color:#000;padding:12px 20px;border-radius:24px;font-weight:700;max-width:90vw}#say:empty{display:none}</style>
+<header><canvas id="hero" role="img" aria-label="Logotipo WHY NO?"></canvas><h1>Logotipo de WhyNo, archivos y normas</h1>
+<div class="r" style="justify-content:center"><button class="main" id="all">Descargar todo en un archivo</button><button data-f="WhyNo-normas-del-logotipo.pdf">Normas, PDF</button></div></header>
+<div id="say" role="status"></div>
+<main>
+<style>.pick{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;margin-top:24px}.stage{border:2px solid var(--l);display:grid;place-items:center;min-height:380px;padding:28px}.stage canvas{max-width:100%;max-height:360px}b.t{display:block;margin:0 0 8px}.pick .r{margin-bottom:22px}@media(max-width:760px){.pick{grid-template-columns:minmax(0,1fr)}.stage{min-height:280px}}</style>
+<section><h2>Logotipo y símbolo</h2><p>Elige versión, color y ancho. El logotipo se usa desde 120 px y el símbolo desde 48 px; más pequeño, solo el mini.</p>
+<div class="pick"><div class="stage" id="stage"><canvas id="prev"></canvas></div><div>
+<b class="t">Versión</b><div class="r" id="oM"></div><b class="t">Color</b><div class="r" id="oV"></div><b class="t">Ancho</b><div class="r" id="oS"></div>
+<div class="r"><button class="main" id="png">Descargar PNG</button><button class="main" id="svg">Descargar SVG</button></div></div></div></section>
+<style>.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px;align-items:end;margin-top:24px}.grid button{border-radius:0;border-color:var(--l);padding:0;text-align:left;width:100%;display:block}.grid canvas{display:block;width:100%;height:auto}.grid span{display:block;padding:10px 12px;border-top:2px solid var(--l)}</style>
+<section><h2>Redes sociales</h2><p>Tamaños listos, con el logotipo colocado para que no se corte. Pulsa una imagen para descargarla.</p><div class="grid" id="soc"></div></section>
+<section><h2>Iconos</h2><p>Para la web y Telegram. Aquí va el símbolo mini, con el trazo más grueso.</p><div class="r" id="ico"></div></section>
+<section><h2>Impresión</h2><p>Vector en CMYK, se amplía a cualquier tamaño. Antes de imprimir, pide una prueba de color.</p><div class="r" id="pr"></div></section>
+<style>.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:24px 0}.sw div{padding:28px 20px;min-height:170px;border:2px solid var(--l)}.sw div:first-child{background:var(--c);color:#000}.sw b{font-size:24px;display:block}ul{padding-left:22px;margin:0;max-width:70ch}li{margin:8px 0}</style>
+<section><h2>Las normas, en breve</h2><div class="sw"><div><b>Crema</b>#FFF8E6<br>CMYK 0 / 2 / 10 / 0</div><div><b>Negro</b>#000000<br>CMYK 60 / 40 / 40 / 100</div></div>
+<ul><li>Alrededor dejamos libre, como mínimo, la altura del anillo del símbolo.</li><li>Sobre oscuro, crema; sobre claro, negro. Sobre una foto recargada, solo con recuadro.</li><li>No lo deformamos, inclinamos ni cambiamos de color. Sin sombras ni degradados.</li><li>No ponemos el logotipo y el símbolo juntos.</li></ul></section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),C='#FFF8E6',K='#000000',pad={logo:90,znak:210,'znak-mini':230};
+const M=[['logo','Logotipo'],['znak','Símbolo'],['znak-mini','Símbolo mini']],V=[['crema-sobre-negro','Crema sobre negro',C,K],['crema-transparente','Crema, sin fondo',C],['negro-sobre-crema','Negro sobre crema',K,C],['negro-transparente','Negro, sin fondo',K],['blanco-transparente','Blanco, sin fondo','#FFFFFF']],SZ=[256,512,1024,2048,4096];
+const st={m:M[0],v:V[0],s:1024};
+const cv=(w,h)=>{const c=document.createElement('canvas');c.width=Math.round(w);c.height=Math.round(h);return c};
+const draw=(c,m,x,y,w,col)=>{const g=c.getContext('2d');g.save();g.translate(x,y);g.scale(w/1000,w/1000);g.fillStyle=col;g.fill(new Path2D(MARKS[m].d),'evenodd');g.restore()};
+const mark=(m,v,s)=>{const p=v[3]?pad[m]:0,k=s/(1000+2*p),c=cv(s,(MARKS[m].h+2*p)*k);if(v[3]){const g=c.getContext('2d');g.fillStyle=v[3];g.fillRect(0,0,c.width,c.height)}draw(c,m,p*k,p*k,1000*k,v[2]);return c};
+const comp=(w,h,m,mw,bg=1)=>{const c=cv(w,h);if(bg){const g=c.getContext('2d');g.fillStyle=K;g.fillRect(0,0,w,h)}draw(c,m,(w-mw)/2,(h-MARKS[m].h*mw/1000)/2,mw,C);return c};
+const svg=(m,v)=>{const p=v[3]?pad[m]:0,W=1000+2*p,H=(MARKS[m].h+2*p).toFixed(2);return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${v[3]?`<rect width="${W}" height="${H}" fill="${v[3]}"/>`:''}<path transform="translate(${p} ${p})" fill="${v[2]}" fill-rule="evenodd" d="${MARKS[m].d}"/></svg>`};
+const blob=c=>new Promise(r=>c.toBlob(r,'image/png')),nm=(m,v)=>`WhyNo-${m.replace('znak','simbolo')}-${v[0]}`;
+let tm;const say=t=>{$('say').textContent=t;clearTimeout(tm);tm=setTimeout(()=>$('say').textContent='',6000)};
+const save=async(filename,data)=>{const u=URL.createObjectURL(data instanceof Blob?data:new Blob([data])),a=document.createElement('a');a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);say('Listo: '+filename)};
+const file=async f=>{const r=await fetch(f);if(!r.ok)throw Error(f);return r.blob()};
+const SOC=[['avatar-simbolo','Avatar, símbolo',1080,1080,'znak',520],['avatar-logo','Avatar, logotipo',1080,1080,'logo',680],['post-cuadrado','Post cuadrado',1080,1080,'logo',620],['post-4x5','Post 4:5',1080,1350,'logo',620],['stories-reels-tiktok','Stories, Reels, TikTok',1080,1920,'logo',620],['portada-facebook','Portada de Facebook',1640,624,'logo',420],['banner-youtube','Banner de YouTube',2560,1440,'logo',460],['vista-previa-enlace','Vista previa de enlace',1200,630,'logo',480]];
+const ICO=[[32,'Web 32',1],[48,'Web 48',1],[180,'iPhone 180',1],[512,'Android 512',1],[100,'Emoji de Telegram 100',0,'telegram-emoji'],[512,'Sticker de Telegram 512',0,'telegram-sticker']];
+const PR=[['logo-crema-sobre-negro','Logotipo, crema sobre negro'],['logo-negro','Logotipo, negro'],['logo-crema','Logotipo, crema'],['simbolo-crema-sobre-negro','Símbolo, crema sobre negro'],['simbolo-negro','Símbolo, negro'],['simbolo-crema','Símbolo, crema']];
+const ic=i=>comp(i[0],i[0],'znak-mini',i[0]*(i[2]?.72:.84),i[2]),icn=i=>`WhyNo-${i[3]||'icono'}-${i[0]}px.png`,prn=p=>`WhyNo-${p[0]}-CMYK.pdf`;
+const btn=(p,t,f)=>{const b=document.createElement('button');b.textContent=t;b.onclick=f;p.append(b);return b};
+const show=()=>{const c=mark(st.m[0],st.v,900),o=$('prev');o.width=c.width;o.height=c.height;o.getContext('2d').drawImage(c,0,0);$('stage').style.background=st.v[3]||(st.v[2]===K?'#fff':'#3a3a3a');
+ for(const[i,l,k]of[['oM',M,'m'],['oV',V,'v'],['oS',SZ,'s']])[...$(i).children].forEach((b,n)=>b.setAttribute('aria-pressed',l[n]===st[k]))};
+M.forEach(x=>btn($('oM'),x[1],()=>{st.m=x;show()}));V.forEach(x=>btn($('oV'),x[1],()=>{st.v=x;show()}));SZ.forEach(x=>btn($('oS'),x+' px',()=>{st.s=x;show()}));show();
+$('png').onclick=async()=>save(nm(st.m[0],st.v)+`-${st.s}px.png`,await blob(mark(st.m[0],st.v,st.s)));
+$('svg').onclick=()=>save(nm(st.m[0],st.v)+'.svg',new Blob([svg(st.m[0],st.v)],{type:'image/svg+xml'}));
+{const h=mark('logo',V[1],1120),o=$('hero');o.width=h.width;o.height=h.height;o.getContext('2d').drawImage(h,0,0)}
+SOC.forEach(s=>{const b=btn($('soc'),'',async()=>save(`${s[0]}-${s[2]}x${s[3]}.png`,await blob(comp(...s.slice(2)))));const k=420/s[2],c=comp(420,Math.round(s[3]*k),s[4],s[5]*k),t=document.createElement('span');t.textContent=`${s[1]}, ${s[2]}×${s[3]}`;b.append(c,t)});
+ICO.forEach(i=>btn($('ico'),i[1],async()=>save(icn(i),await blob(ic(i)))));
+const pdf=f=>file(f).then(b=>save(f,b)).catch(()=>say('El archivo no se ha cargado. Recarga la página'));
+PR.forEach(p=>btn($('pr'),p[1],()=>pdf(prn(p))));document.querySelector('[data-f]').onclick=e=>pdf(e.currentTarget.dataset.f);
+$('all').onclick=async e=>{const b=e.currentTarget,t=b.textContent;b.disabled=true;try{
+ if(!window.JSZip)await new Promise((r,j)=>{const s=document.createElement('script');s.src='../../jszip.min.js';s.onload=r;s.onerror=j;document.head.append(s)});
+ const z=new JSZip,D={logo:'01-Logo/',znak:'02-Simbolo/','znak-mini':'02-Simbolo/Mini/'};let n=0;
+ z.file('00-Brandbook/WhyNo-normas-del-logotipo.pdf',await file('WhyNo-normas-del-logotipo.pdf'));
+ for(const[m]of M)for(const v of V){z.file(D[m]+'SVG/'+nm(m,v)+'.svg',svg(m,v));for(const s of m==='znak-mini'?[64,128,256,512]:SZ)z.file(D[m]+'PNG/'+nm(m,v)+`-${s}px.png`,await blob(mark(m,v,s)));b.textContent=`Preparando, ${Math.round(++n/15*100)}%`}
+ for(const s of SOC)z.file(`04-Redes/${s[0]}-${s[2]}x${s[3]}.png`,await blob(comp(...s.slice(2))));
+ for(const i of ICO)z.file('03-Iconos/'+icn(i),await blob(ic(i)));for(const p of PR)z.file('05-Impresion/'+prn(p),await file(prn(p)));
+ await save('WhyNo-Logo.zip',await z.generateAsync({type:'blob'}))}catch(x){say('No se ha podido crear el archivo. Inténtalo de nuevo')}b.textContent=t;b.disabled=false};
+}</script></body></html>
