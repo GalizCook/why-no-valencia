@@ -488,6 +488,7 @@ header .lead[data-i="2"]{margin-top:18px!important}
 @media(min-width:1001px){:root{--m:5.5px}.vine{--o:31px;--p:20px}.logo,.logo1{scale:none}.logo1{width:540px}.row .b,.story .b,.row.food .b{--s:42px}.end .b{--s:46px!important}.sprout,.sprout.on,.sprout:not(.on){width:180px!important}#toy{height:240px!important}.row .a>svg{scale:.8}}
 
 .pie i{min-height:0!important;position:absolute;left:0;right:0;top:100%}.pie{position:relative}
+.duo legend{min-height:3.6em!important}
 
 /*]]>*/</style>
 <main id="order" hidden="hidden"><div class="frm">
